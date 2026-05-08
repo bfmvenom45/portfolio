@@ -30,5 +30,5 @@ npm run build
 
 ## Live Portfolio
 
-- Main portfolio: https://bushko.dev
+- Main portfolio: https://ga-portfolio-rho.vercel.app/
 - Full works portfolio: https://dev-bushko.vercel.app
